@@ -97,7 +97,7 @@ public final class HondeyScreen extends Screen {
                         () -> thicknessName(HondeyConfig.get().hitboxThickness),
                         v -> HondeyConfig.get().hitboxThickness = thicknessValue(v),
                         left, y + 75);
-[14.12.2026 21:44] : addCycle("Color",
+addCycle("Color",
                         new String[]{"Violet", "Cyan", "Pink", "White"},
                         () -> colorName(HondeyConfig.get().hitboxColor),
                         v -> HondeyConfig.get().hitboxColor = colorValue(v),
@@ -206,7 +206,7 @@ public final class HondeyScreen extends Screen {
     private Component cycleLabel(String name, String value) {
         return Component.literal(name + ": " + value);
     }
-[14.12.2026 21:44] : private void addText(int x, int y, String value) {
+private void addText(int x, int y, String value) {
         addRenderableWidget(Button.builder(
                 Component.literal(value), b -> {})
                 .bounds(x, y, 280, 20).build());
