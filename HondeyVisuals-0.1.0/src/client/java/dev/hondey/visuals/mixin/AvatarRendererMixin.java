@@ -1,6 +1,7 @@
 package dev.hondey.visuals.mixin;
 
 import dev.hondey.visuals.HondeyConfig;
+import dev.hondey.visuals.HondeyHandsTextures;
 import net.minecraft.client.renderer.entity.player.AvatarRenderer;
 import net.minecraft.resources.Identifier;
 import org.spongepowered.asm.mixin.Mixin;
