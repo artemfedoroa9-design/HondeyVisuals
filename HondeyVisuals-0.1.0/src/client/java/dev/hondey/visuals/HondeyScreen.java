@@ -1,4 +1,4 @@
-[14.12.2026 21:44] : package dev.hondey.visuals;
+package dev.hondey.visuals;
 
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
