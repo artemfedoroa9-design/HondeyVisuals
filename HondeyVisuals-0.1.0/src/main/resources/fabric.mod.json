@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "hondey_visuals",
+  "version": "${version}",
+  "name": "Hondey Visuals",
+  "description": "Client-side visual customization for Minecraft 1.21.11.",
+  "authors": [
+    "Hondey"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.hondey.visuals.HondeyVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "hondey_visuals.mixins.json"
+  ]
+}
