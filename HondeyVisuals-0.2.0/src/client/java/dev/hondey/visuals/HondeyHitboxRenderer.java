@@ -27,7 +27,7 @@ public final class HondeyHitboxRenderer {
                 int stroke = hovered ? c.hitboxHoverColor : c.hitboxColor;
                 int fill = hovered ? c.hitboxHoverFillColor : c.hitboxFillColor;
                 fill = withAlpha(fill, c.hitboxOpacity);
-                Gizmos.cuboid(entity.getBoundingBox(), GizmoStyle.filledAndStroked(stroke, width, fill));
+                Gizmos.cuboid(entity.getBoundingBox(), GizmoStyle.strokeAndFill(stroke, width, fill));
 
                 if (c.hitboxEyeLine) {
                     AABB box = entity.getBoundingBox();
